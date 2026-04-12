@@ -15,7 +15,7 @@
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<PackageProjectUrl>https://github.com/cncsharp-dev/MengXinSheQu.Library</PackageProjectUrl>
 		<PackageIcon>logo.png</PackageIcon>
-		<Version>1.0.0</Version>
+		<Version>1.0.1</Version>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/CnCSharp-Dev/MengXinSheQu.Library</RepositoryUrl>
 	</PropertyGroup>

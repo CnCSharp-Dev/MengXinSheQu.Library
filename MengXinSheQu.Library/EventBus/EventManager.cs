@@ -57,7 +57,7 @@ namespace MengXinSheQu.Library.EventBus
         /// <summary>
         /// 注销调用该方法的程序集所有<see cref="IEventHandler"/>
         /// </summary>
-        internal static void Unregister()
+        public static void Unregister()
         {
             var asm = Assembly.GetCallingAssembly();
             if (!_list.TryGetValue(asm, out var handlers))

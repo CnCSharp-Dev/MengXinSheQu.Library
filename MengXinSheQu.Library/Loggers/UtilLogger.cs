@@ -11,7 +11,7 @@ namespace MengXinSheQu.Library.Loggers
         /// 发送一个Debug信息，如果没有启动Debug则不发送
         /// </summary>
         /// <param name="msg">要发送的信息</param>
-        public static void Debug(string msg)
+        public static void Debug(object msg)
         {
             if (Plugin.Instance != null && Plugin.Instance.Debug)
                 Logger.Raw($"[MengXinSheQu.Library] {msg}", ConsoleColor.DarkGreen);
@@ -20,7 +20,7 @@ namespace MengXinSheQu.Library.Loggers
         /// 发送一个Info信息
         /// </summary>
         /// <param name="msg">要发送的信息</param>
-        public static void Info(string msg)
+        public static void Info(object msg)
         {
             Logger.Raw($"[MengXinSheQu.Library] {msg}", ConsoleColor.Cyan);
         }
@@ -28,7 +28,7 @@ namespace MengXinSheQu.Library.Loggers
         /// 发送一个Error信息
         /// </summary>
         /// <param name="msg">要发送的信息</param>
-        public static void Error(string msg)
+        public static void Error(object msg)
         {
             Logger.Raw($"[MengXinSheQu.Library] {msg}", ConsoleColor.Red);
         }
@@ -36,7 +36,7 @@ namespace MengXinSheQu.Library.Loggers
         /// 发送一个Warn信息
         /// </summary>
         /// <param name="msg">要发送的信息</param>
-        public static void Warn(string msg)
+        public static void Warn(object msg)
         {
             Logger.Raw($"[MengXinSheQu.Library] {msg}", ConsoleColor.DarkYellow);
         }
